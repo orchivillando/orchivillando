@@ -1,7 +1,37 @@
 ## Hi there 👋
+💫 About Me
 
-# 💫 About Me:
-Hi, I’m BBGTK Jateng 👋<br>A software developer & AI practitioner focused on building government internal systems, educational platforms, and AI-powered services.<br><br>I actively develop applications that integrate AI, web technologies, mobile apps, and automation, especially for public services, education, and internal government workflows.<br><br>🚀 What I Do<br><br>🤖 AI Integration<br><br>AI chatbot for complaint handling & information services (ULT)<br><br>AI-assisted translation, transcription, and document processing<br><br>Internal AI discipline & governance systems<br><br>🌐 Web Development<br><br>CodeIgniter 4 (CI4) based systems<br><br>Google Sheets ↔ MySQL synchronization<br><br>API-based automation using Google Apps Script<br><br>📱 Mobile Development<br><br>Android apps (Java)<br><br>Firebase Authentication & Notifications<br><br>Google Sign-In integration<br><br>⚙️ Automation & Scripting<br><br>Google Apps Script (Sheets, Web App, API)<br><br>Data synchronization & reporting<br><br>Browser automation (Puppeteer / scripting)<br><br>🧰 Tech Stack<br><br>Languages & Frameworks<br><br>PHP (CodeIgniter 4)<br><br>Java (Android)<br><br>Python (Streamlit, AI tools)<br><br>JavaScript<br><br>AI & Data<br><br>LLM integration (local & API-based)<br><br>AI prompt engineering<br><br>Subtitle & text translation pipelines<br><br>Speech-to-text & transcription comparison<br><br>Tools & Platforms<br><br>Google Apps Script<br><br>Google Sheets API<br><br>Firebase (Auth & FCM)<br><br>MySQL<br><br>Streamlit<br><br>GitHub Actions (basic workflows)<br><br>🏗️ Notable Projects<br><br>🏛️ AI-based ULT (Unit Layanan Terpadu)<br><br>AI handles first response<br><br>Automatic handover to admin when needed<br><br>Clear AI-to-human transition logic<br><br>♻️ Bank Sampah App – “Ngolah Rejeki”<br><br>Android app for waste management<br><br>User & admin dashboard<br><br>Google Sheets as backend database<br><br>🎓 PKS Web Platform<br><br>Participant management<br><br>Billing & payment status synchronization<br><br>Automated reporting<br><br>🎬 Subtitle Generator & Translator<br><br>.srt upload & translation<br><br>Streamlit-based UI<br><br>AI-powered language processing<br><br>🎯 Focus Areas<br><br>AI for public service & education<br><br>Practical, deployable AI (not just experiments)<br><br>Clean, maintainable, real-world systems<br><br>Automation to reduce manual administrative work<br><br>📫 Let’s Collaborate<br><br>I’m open to collaboration on:<br><br>AI-powered government systems<br><br>Educational technology<br><br>Internal tools & automation<br><br>Open-source AI utilities
+Hi, I’m BBGTK Jateng 👋
+A Software Developer & AI Practitioner focused on building government systems, educational platforms, and AI-powered services.
+
+I specialize in integrating AI, web, mobile, and automation to improve public services and internal workflows.
+
+🚀 What I Do
+🤖 Build AI chatbots for public service & complaint systems (ULT)
+🌐 Develop web systems using PHP (CodeIgniter 4)
+📱 Create Android apps with Firebase integration
+⚙️ Automate workflows using Google Apps Script & APIs
+🔄 Synchronize data between Google Sheets & MySQL
+🧰 Tech Stack
+
+Languages
+PHP (CodeIgniter 4) • Java • Python • JavaScript
+
+AI & Data
+LLM Integration • Prompt Engineering • Speech-to-Text • Translation Pipelines
+
+Tools
+Google Apps Script • Firebase • MySQL • Streamlit • GitHub Actions
+
+🏗️ Key Projects
+🏛️ AI-based ULT System — AI-assisted complaint handling
+♻️ Ngolah Rejeki — Android waste management app
+🎓 PKS Platform — participant & billing management system
+🎬 Subtitle Generator — AI subtitle translation tool
+🎯 Focus
+AI for public service & education
+Practical, deployable AI systems
+Automation to reduce manual administrative work
 
 
 ## 🌐 Socials:
