@@ -1,34 +1,43 @@
-## Hi there 👋
-💫 About Me
+# 👋 Halo, Saya Grizenzio Orchivillando
 
-Hi, I’m BBGTK Jateng 👋
-A Software Developer & AI Practitioner focused on building government systems, educational platforms, and AI-powered services.
+Pranata Laboratorium Pendidikan • AI Engineer • Full Stack Developer
 
-I specialize in integrating AI, web, mobile, and automation to improve public services and internal workflows.
+Saya membangun aplikasi berbasis AI, Web, dan Mobile untuk mendukung transformasi digital di sektor pemerintahan dan pendidikan.
 
-🚀 What I Do
-🤖 Build AI chatbots for public service & complaint systems (ULT)
-🌐 Develop web systems using PHP (CodeIgniter 4)
-📱 Create Android apps with Firebase integration
-⚙️ Automate workflows using Google Apps Script & APIs
-🔄 Synchronize data between Google Sheets & MySQL
-🧰 Tech Stack
+## 🚀 Fokus
 
-Languages
-PHP (CodeIgniter 4) • Java • Python • JavaScript
+- AI Engineering
+- Flutter Development
+- CodeIgniter 4
+- Supabase & PostgreSQL
+- Workflow Automation
+- Self-Hosted AI Infrastructure
 
-AI & Data
-LLM Integration • Prompt Engineering • Speech-to-Text • Translation Pipelines
+## 🛠️ Teknologi
 
-Tools
-Google Apps Script • Firebase • MySQL • Streamlit • GitHub Actions
+**Mobile**
+Flutter • Dart
 
-🏗️ Key Projects
-🏛️ AI-based ULT System — AI-assisted complaint handling
-♻️ Ngolah Rejeki — Android waste management app
-🎓 PKS Platform — participant & billing management system
-🎬 Subtitle Generator — AI subtitle translation tool
-🎯 Focus
-AI for public service & education
-Practical, deployable AI systems
-Automation to reduce manual administrative work
+**Backend**
+CodeIgniter 4 • Supabase • PostgreSQL • MySQL
+
+**Frontend**
+Tailwind CSS • JavaScript • jQuery
+
+**AI**
+LLM • Prompt Engineering • RAG • AI Agent
+
+**DevOps**
+Docker • Linux • GitHub Actions • Firebase
+
+## 📌 Project
+
+- 📚 DailyLog AI
+- 🏫 PAWARTA
+- 💼 PKS Management System
+- ♻️ Ngolah Rejeki
+- 🏛️ Sistem Digital BBGTK Jawa Tengah
+
+---
+
+> *Building practical AI solutions for government, education, and public services.*
